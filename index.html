@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ragav's personal portfolio website">
+  <title>Ragav | Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">R<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Ragav<span>.</span></h1>
+        <h2>AI &amp; Data Science Student</h2>
+        <p class="intro">I am an aspiring AI and Data Science student passionate about technology, programming, and building innovative projects. I enjoy learning new skills and solving real-world problems.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">View my work <span>↗</span></a>
+          <a class="button secondary" href="#contact">Contact me</a>
+        </div>
+        <p class="availability"><span></span> Open to learning and opportunities</p>
+      </div>
+      <div class="hero-art" aria-label="Decorative profile illustration">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="avatar">R<span>.</span></div>
+        <div class="float-card card-top">Curious mind ✦</div>
+        <div class="float-card card-bottom">Always learning ↗</div>
+      </div>
+    </section>
+
+    <section class="section soft-bg" id="about">
+      <div class="container narrow">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2 class="section-title">About <span>Me</span></h2>
+        <p class="section-text">I’m Ragav, pursuing B.Tech in Artificial Intelligence and Data Science at VSB College of Engineering Technical Campus, Coimbatore. I’m interested in programming, web development, and building practical tech solutions.</p>
+        <p class="section-text">My goal is to keep learning, strengthen my core coding skills, and build projects that solve real-world problems.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="education">
+      <p class="eyebrow">MY LEARNING JOURNEY</p>
+      <h2 class="section-title">Edu<span>cation</span></h2>
+      <article class="education-card">
+        <div class="education-icon">✦</div>
+        <div>
+          <h3>B.Tech – Artificial Intelligence and Data Science</h3>
+          <p class="muted">VSB College of Engineering Technical Campus, Coimbatore</p>
+          <p class="muted">2025–2029</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="section soft-bg" id="skills">
+      <div class="container">
+        <p class="eyebrow">WHAT I WORK WITH</p>
+        <h2 class="section-title">Technical <span>Skills</span></h2>
+        <p class="section-text">Core programming and web technologies I am learning and practising.</p>
+        <div class="skill-grid">
+          <div class="skill">Java</div>
+          <div class="skill">Python</div>
+          <div class="skill">HTML</div>
+          <div class="skill">C++</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <p class="eyebrow">THINGS I'VE BUILT</p>
+      <h2 class="section-title">My <span>Projects</span></h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-number">01</div>
+          <h3>Personal Portfolio Website</h3>
+          <p>A responsive website that introduces me, highlights my skills, and displays my projects and contact information.</p>
+          <div class="tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+          <span class="project-note">Week 1 internship project</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-inner">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2 class="section-title">Have a project in <span>mind?</span></h2>
+        <p class="section-text">I’d be happy to connect, learn, and discuss opportunities.</p>
+        <div class="contact-links">
+          <a class="button primary" href="mailto:ragavofficial17@gmail.com">Email me ↗</a>
+          <a class="button secondary" href="https://www.linkedin.com/in/ragav-a-7b3578443/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="button secondary" href="https://github.com/ragavofficial17" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Ragav. Built with HTML, CSS &amp; JavaScript.</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
